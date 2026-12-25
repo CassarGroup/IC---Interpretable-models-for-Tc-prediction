@@ -156,7 +156,7 @@ def optimization(X_train, y_train):
     )
 
     objective_fn = make_objective(X_train, y_train)
-    clusters_study.optimize(objective_fn, n_trials=N_TRIALS)
+    clusters_study.optimize(objective_fn, n_trials=N_TRIALS, n_jobs=1, gc_after_trial=True)
 
     best_trial = clusters_study.best_trial
 

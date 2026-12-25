@@ -31,7 +31,7 @@ from statsmodels.genmod.families.links import (
     Log,
 )
 
-from script_glm_robusto import Clustering_GLM, cross_validation
+from script_glm import Clustering_GLM, cross_validation
 
 from pymatgen.core import Composition
 
@@ -157,7 +157,7 @@ def optimization(X_train, y_train):
     )
 
     objective_fn = make_objective(X_train, y_train)
-    clusters_study.optimize(objective_fn, n_trials=N_TRIALS)
+    clusters_study.optimize(objective_fn, n_trials=N_TRIALS, n_jobs=1, gc_after_trial=True)
 
     best_trial = clusters_study.best_trial
 

@@ -1,0 +1,8 @@
+,Family,Link,RMSE
+0,Gamma,log,17.904561981501462
+1,Gamma,identity,24.97124554661951
+2,Gamma,inverse_power,35.938596995639635
+3,Gaussian,log,16.20165838887359
+4,Gaussian,identity,17.965797919374783
+5,Gaussian,inverse_power,20.62857903289567
+6,InverseGaussian,identity,2041.5315154878085
